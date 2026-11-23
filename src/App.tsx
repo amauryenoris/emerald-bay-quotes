@@ -1,5 +1,6 @@
 import React, { useState, useMemo, useEffect, useRef } from 'react';
-import { Home, Calculator, FileDown, Users, Car, Send, DollarSign, PawPrint } from 'lucide-react';
+import { Home, Calculator, FileDown, Users, Car, Send, DollarSign, PawPrint, FileText, List, BarChart3, Shield } from 'lucide-react';
+import NavTab from './components/NavTab';
 import ReactGA from 'react-ga4';
 import { useLanguage } from './context/LanguageContext';
 import { useAuth } from './context/AuthContext';
@@ -1188,101 +1189,51 @@ const RentalQuoteApp: React.FC = () => {
   return (
     <div className="min-h-screen bg-gradient-to-br from-emerald-light/20 to-emerald-primary/10">
       <header className="bg-white shadow-sm border-b border-gray-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-3">
-              <img 
-                src="/Emerald_Bay_Logo_for_Documents.png" 
-                alt="Emerald Bay Logo" 
-                className="h-20 w-auto object-contain mr-4"
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between gap-4 py-3">
+            <div className="flex min-w-0 items-center gap-3">
+              <img
+                src="/Emerald_Bay_Logo_for_Documents.png"
+                alt="Emerald Bay Logo"
+                className="h-12 w-auto object-contain"
               />
-              <div>
-                <h1 className="text-2xl font-bold text-gray-900">Emerald Bay Quote System</h1>
-                <p className="text-gray-600">Rental community quote system</p>
-              </div>
+              <h1 className="truncate text-lg font-bold text-gray-900 sm:text-xl">Emerald Bay Quote System</h1>
             </div>
-            <div className="flex items-center gap-4">
-              <div className="flex items-center gap-2">
-                <button
-                  onClick={() => setCurrentView('form')}
-                  className={`px-4 py-2 rounded-lg font-medium transition-colors ${
-                    currentView === 'form'
-                      ? 'bg-[#1DAA6C] text-white'
-                      : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
-                  }`}
-                >
-                  {t('nav.generateQuote')}
-                </button>
-                <button
-                  onClick={() => setCurrentView('dashboard')}
-                  className={`px-4 py-2 rounded-lg font-medium transition-colors ${
-                    currentView === 'dashboard'
-                      ? 'bg-[#1DAA6C] text-white'
-                      : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
-                  }`}
-                >
-                  {t('nav.viewQuotes')}
-                </button>
-                <button
-                  onClick={() => setCurrentView('analysis')}
-                  className={`px-4 py-2 rounded-lg font-medium transition-colors ${
-                    currentView === 'analysis'
-                      ? 'bg-[#1DAA6C] text-white'
-                      : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
-                  }`}
-                >
-                  {t('nav.financialAnalysis')}
-                </button>
-                {isAdmin && (
+            <div className="flex items-center gap-3">
+              {user && (
+                <p className="hidden max-w-[200px] truncate text-sm text-gray-600 md:block">{user.email}</p>
+              )}
+              <div className="flex items-center gap-1">
+                {(['en', 'es'] as const).map((lang) => (
                   <button
-                    onClick={() => setCurrentView('admin')}
-                    className={`px-4 py-2 rounded-lg font-medium transition-colors ${
-                      currentView === 'admin'
-                        ? 'bg-[#1DAA6C] text-white'
-                        : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
+                    key={lang}
+                    onClick={() => setLanguage(lang)}
+                    className={`rounded px-2.5 py-1 text-xs font-medium transition-colors ${
+                      language === lang
+                        ? 'bg-emerald-primary text-white'
+                        : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
                     }`}
                   >
-                    {t('nav.admin')}
+                    {lang.toUpperCase()}
                   </button>
-                )}
-              </div>
-              {user && (
-                <div className="text-right text-sm">
-                  <p className="text-gray-700 font-medium truncate max-w-[200px]">
-                    {user.email}
-                  </p>
-                </div>
-              )}
-              <div className="flex items-center space-x-2 border-l pl-4">
-                <button
-                  onClick={() => setLanguage('en')}
-                  className={`px-3 py-1 rounded ${
-                    language === 'en' 
-                      ? 'bg-green-600 text-white' 
-                      : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
-                  }`}
-                >
-                  EN
-                </button>
-                <button
-                  onClick={() => setLanguage('es')}
-                  className={`px-3 py-1 rounded ${
-                    language === 'es' 
-                      ? 'bg-green-600 text-white' 
-                      : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
-                  }`}
-                >
-                  ES
-                </button>
+                ))}
               </div>
               <button
                 onClick={signOut}
-                className="text-xs px-3 py-1.5 rounded-full border border-gray-300 text-gray-700 hover:bg-gray-100 transition-colors"
+                className="rounded-full border border-gray-300 px-3 py-1.5 text-xs text-gray-700 transition-colors hover:bg-gray-100"
               >
                 {t('auth.logout')}
               </button>
             </div>
           </div>
+          <nav className="-mb-px flex overflow-x-auto border-t border-gray-100">
+            <NavTab icon={FileText} label={t('nav.generateQuote')} isActive={currentView === 'form'} onClick={() => setCurrentView('form')} />
+            <NavTab icon={List} label={t('nav.viewQuotes')} isActive={currentView === 'dashboard'} onClick={() => setCurrentView('dashboard')} />
+            <NavTab icon={BarChart3} label={t('nav.financialAnalysis')} isActive={currentView === 'analysis'} onClick={() => setCurrentView('analysis')} />
+            {isAdmin && (
+              <NavTab icon={Shield} label={t('nav.admin')} isActive={currentView === 'admin'} onClick={() => setCurrentView('admin')} />
+            )}
+          </nav>
         </div>
       </header>
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
