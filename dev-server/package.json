@@ -1,0 +1,23 @@
+{
+  "name": "emerald-bay-fa-dev-server",
+  "private": true,
+  "type": "module",
+  "description": "Local statement extraction server for the Financial Analysis module (dev only)",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "extract": "tsx src/extract-cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.6.0",
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

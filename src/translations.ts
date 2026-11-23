@@ -1,5 +1,8 @@
+import { faEn, faEs } from './features/financial-analysis/i18n'
+
 export const translations = {
   en: {
+    ...faEn,
     // Authentication
     'auth.login': 'Log In',
     'auth.register': 'Create Account',
@@ -146,6 +149,7 @@ export const translations = {
     'common.months': 'months',
   },
   es: {
+    ...faEs,
     // Autenticación
     'auth.login': 'Iniciar Sesión',
     'auth.register': 'Crear Cuenta',

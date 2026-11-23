@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { Home, Calculator, FileDown, Users, Car, Send, DollarSign, PawPrint } from 'lucide-react';
 import ReactGA from 'react-ga4';
 import { useLanguage } from './context/LanguageContext';
@@ -7,6 +7,7 @@ import Login from './components/features/auth/Login';
 import Register from './components/features/auth/Register';
 import Dashboard from './components/features/dashboard/Dashboard';
 import AdminPanel from './components/features/admin/AdminPanel';
+import FinancialAnalysis from './components/features/financial-analysis/FinancialAnalysis';
 import { supabase } from './lib/supabase';
 import { sanitizeText } from './utils/sanitize';
 import { logError } from './utils/errorHandler';
@@ -50,7 +51,11 @@ interface Special {
 const RentalQuoteApp: React.FC = () => {
   const { language, setLanguage, t } = useLanguage();
   const { user, signOut } = useAuth();
-  const [currentView, setCurrentView] = useState<'form' | 'dashboard' | 'admin'>('form');
+  const [currentView, setCurrentView] = useState<'form' | 'dashboard' | 'admin' | 'analysis'>('form');
+  const currentViewRef = useRef(currentView);
+  useEffect(() => {
+    currentViewRef.current = currentView;
+  }, [currentView]);
   const [isAdmin, setIsAdmin] = useState<boolean>(false);
   const [userRole, setUserRole] = useState<string>('');
   const [activeSpecials, setActiveSpecials] = useState<Special[]>([]);
@@ -90,7 +95,8 @@ const RentalQuoteApp: React.FC = () => {
     // Solo evalúa el reload cuando el usuario vuelve al tab/foco
     const handleVisibilityOrFocus = () => {
       const inactiveTime = Date.now() - lastActivity;
-      if (inactiveTime > 1 * 60 * 1000) {
+      // El análisis financiero vive en memoria (datos sensibles, sin guardar): recargar borraría la revisión
+      if (currentViewRef.current !== 'analysis' && inactiveTime > 1 * 60 * 1000) {
         console.log('📍 Inactivity detected, reloading page...');
         window.location.reload();
       }
@@ -1217,6 +1223,16 @@ const RentalQuoteApp: React.FC = () => {
                 >
                   {t('nav.viewQuotes')}
                 </button>
+                <button
+                  onClick={() => setCurrentView('analysis')}
+                  className={`px-4 py-2 rounded-lg font-medium transition-colors ${
+                    currentView === 'analysis'
+                      ? 'bg-[#1DAA6C] text-white'
+                      : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
+                  }`}
+                >
+                  {t('nav.financialAnalysis')}
+                </button>
                 {isAdmin && (
                   <button
                     onClick={() => setCurrentView('admin')}
@@ -1817,6 +1833,7 @@ const RentalQuoteApp: React.FC = () => {
         </div>
         )}
         {currentView === 'dashboard' && <Dashboard key={dashboardRefresh} />}
+        {currentView === 'analysis' && <FinancialAnalysis />}
         {currentView === 'admin' && userRole === 'admin' && (
           <AdminPanel />
         )}
