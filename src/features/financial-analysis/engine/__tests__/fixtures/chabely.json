@@ -1,0 +1,497 @@
+{
+  "applicationDate": "2026-10-12",
+  "rent": 2000,
+  "applicants": [
+    {
+      "id": "a1",
+      "name": "Chabely Lazaga",
+      "isIncomeProducing": true,
+      "incomeType": "W2",
+      "employer": "Lazaga Behavioral Services",
+      "otherIncome": [
+        "Milagros Ravelo Perez"
+      ],
+      "linkedDescriptors": [],
+      "excludedSources": []
+    },
+    {
+      "id": "a2",
+      "name": "Carlos J. Gil Perez",
+      "isIncomeProducing": false,
+      "incomeType": "W2",
+      "employer": "",
+      "otherIncome": [],
+      "linkedDescriptors": [],
+      "excludedSources": []
+    }
+  ],
+  "statements": [
+    {
+      "id": "b-apr",
+      "applicantId": "a1",
+      "accountId": "BOFA-8885",
+      "bank": "Bank of America",
+      "last4": "8885",
+      "periodStart": "2026-04-01",
+      "periodEnd": "2026-04-30",
+      "totalDepositsReported": 2508
+    },
+    {
+      "id": "b-may",
+      "applicantId": "a1",
+      "accountId": "BOFA-8885",
+      "bank": "Bank of America",
+      "last4": "8885",
+      "periodStart": "2026-05-01",
+      "periodEnd": "2026-05-31",
+      "totalDepositsReported": 8719
+    },
+    {
+      "id": "b-jun",
+      "applicantId": "a1",
+      "accountId": "BOFA-8885",
+      "bank": "Bank of America",
+      "last4": "8885",
+      "periodStart": "2026-06-01",
+      "periodEnd": "2026-06-30",
+      "totalDepositsReported": 3861
+    },
+    {
+      "id": "b-jul",
+      "applicantId": "a1",
+      "accountId": "BOFA-8885",
+      "bank": "Bank of America",
+      "last4": "8885",
+      "periodStart": "2026-07-01",
+      "periodEnd": "2026-07-31",
+      "totalDepositsReported": 5426.85
+    },
+    {
+      "id": "b-sep",
+      "applicantId": "a1",
+      "accountId": "BOFA-8885",
+      "bank": "Bank of America",
+      "last4": "8885",
+      "periodStart": "2026-09-01",
+      "periodEnd": "2026-09-30",
+      "totalDepositsReported": 2560.13
+    },
+    {
+      "id": "p-1",
+      "applicantId": "a1",
+      "accountId": "BOFA-2161",
+      "bank": "Bank of America",
+      "last4": "2161",
+      "periodStart": "2026-03-19",
+      "periodEnd": "2026-04-17",
+      "totalDepositsReported": 0
+    },
+    {
+      "id": "p-2",
+      "applicantId": "a1",
+      "accountId": "BOFA-2161",
+      "bank": "Bank of America",
+      "last4": "2161",
+      "periodStart": "2026-06-17",
+      "periodEnd": "2026-07-20",
+      "totalDepositsReported": 1100
+    },
+    {
+      "id": "p-3",
+      "applicantId": "a1",
+      "accountId": "BOFA-2161",
+      "bank": "Bank of America",
+      "last4": "2161",
+      "periodStart": "2026-07-21",
+      "periodEnd": "2026-08-18",
+      "totalDepositsReported": 3140
+    },
+    {
+      "id": "p-4",
+      "applicantId": "a1",
+      "accountId": "BOFA-2161",
+      "bank": "Bank of America",
+      "last4": "2161",
+      "periodStart": "2026-08-19",
+      "periodEnd": "2026-09-17",
+      "totalDepositsReported": 1500
+    },
+    {
+      "id": "w-0",
+      "applicantId": "a1",
+      "accountId": "WF-8291",
+      "bank": "Wells Fargo",
+      "last4": "8291",
+      "periodStart": "2026-01-07",
+      "periodEnd": "2026-02-06",
+      "totalDepositsReported": 500
+    },
+    {
+      "id": "w-1",
+      "applicantId": "a1",
+      "accountId": "WF-8291",
+      "bank": "Wells Fargo",
+      "last4": "8291",
+      "periodStart": "2026-04-08",
+      "periodEnd": "2026-05-07",
+      "totalDepositsReported": 4888
+    },
+    {
+      "id": "w-2",
+      "applicantId": "a1",
+      "accountId": "WF-8291",
+      "bank": "Wells Fargo",
+      "last4": "8291",
+      "periodStart": "2026-05-08",
+      "periodEnd": "2026-06-05",
+      "totalDepositsReported": 1300
+    },
+    {
+      "id": "w-3",
+      "applicantId": "a1",
+      "accountId": "WF-8291",
+      "bank": "Wells Fargo",
+      "last4": "8291",
+      "periodStart": "2026-07-08",
+      "periodEnd": "2026-08-07",
+      "totalDepositsReported": 297.5
+    },
+    {
+      "id": "w-4",
+      "applicantId": "a1",
+      "accountId": "WF-8291",
+      "bank": "Wells Fargo",
+      "last4": "8291",
+      "periodStart": "2026-08-08",
+      "periodEnd": "2026-09-08",
+      "totalDepositsReported": 910
+    },
+    {
+      "id": "w-5",
+      "applicantId": "a1",
+      "accountId": "WF-8291",
+      "bank": "Wells Fargo",
+      "last4": "8291",
+      "periodStart": "2026-09-09",
+      "periodEnd": "2026-10-07",
+      "totalDepositsReported": 3200
+    }
+  ],
+  "credits": [
+    {
+      "id": "c01",
+      "statementId": "b-sep",
+      "date": "2026-09-08",
+      "description": "BKOFAMERICA MOBILE 09/08 DEPOSIT",
+      "amount": 910.13,
+      "counterparty": null,
+      "category": "mobile_check_deposit"
+    },
+    {
+      "id": "c02",
+      "statementId": "b-sep",
+      "date": "2026-09-15",
+      "description": "BEHAVIOR PROFESS DES:PAYROLL ID:0915 INDN:LAZAGA BEHAVIORAL SERV CO ID:XXXXX7421 PPD",
+      "amount": 1650,
+      "counterparty": "BEHAVIOR PROFESS",
+      "category": "payroll"
+    },
+    {
+      "id": "c03",
+      "statementId": "w-5",
+      "date": "2026-09-16",
+      "description": "ATM Cash Deposit 09/16",
+      "amount": 1700,
+      "counterparty": null,
+      "category": "cash_atm_deposit"
+    },
+    {
+      "id": "c04",
+      "statementId": "w-5",
+      "date": "2026-09-30",
+      "description": "Zelle payment from Milagros Ravelo Perez Conf# S930",
+      "amount": 1500,
+      "counterparty": "Milagros Ravelo Perez",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c05",
+      "statementId": "p-3",
+      "date": "2026-08-14",
+      "description": "BKOFAMERICA ATM 08/14 DEPOSIT",
+      "amount": 690,
+      "counterparty": null,
+      "category": "cash_atm_deposit"
+    },
+    {
+      "id": "c06",
+      "statementId": "w-4",
+      "date": "2026-08-17",
+      "description": "ATM Cash Deposit 08/17",
+      "amount": 850,
+      "counterparty": null,
+      "category": "cash_atm_deposit"
+    },
+    {
+      "id": "c07",
+      "statementId": "p-4",
+      "date": "2026-08-27",
+      "description": "Zelle payment from Milagros Ravelo Perez Conf# A827",
+      "amount": 1500,
+      "counterparty": "Milagros Ravelo Perez",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c08",
+      "statementId": "b-jul",
+      "date": "2026-07-02",
+      "description": "BEHAVIOR PROFESS DES:PAYROLL ID:0702 INDN:LAZAGA BEHAVIORAL SERV CO ID:XXXXX7421 PPD",
+      "amount": 2029.5,
+      "counterparty": "BEHAVIOR PROFESS",
+      "category": "payroll"
+    },
+    {
+      "id": "c09",
+      "statementId": "b-jul",
+      "date": "2026-07-17",
+      "description": "BEHAVIOR PROFESS DES:PAYROLL ID:0717 INDN:LAZAGA BEHAVIORAL SERV CO ID:XXXXX7421 PPD",
+      "amount": 709.5,
+      "counterparty": "BEHAVIOR PROFESS",
+      "category": "payroll"
+    },
+    {
+      "id": "c10",
+      "statementId": "b-jul",
+      "date": "2026-07-31",
+      "description": "BEHAVIOR PROFESS DES:PAYROLL ID:0731 INDN:LAZAGA BEHAVIORAL SERV CO ID:XXXXX7421 PPD",
+      "amount": 2178,
+      "counterparty": "BEHAVIOR PROFESS",
+      "category": "payroll"
+    },
+    {
+      "id": "c11",
+      "statementId": "w-3",
+      "date": "2026-07-09",
+      "description": "Zelle payment from Milagros Ravelo Perez Conf# J709",
+      "amount": 125,
+      "counterparty": "Milagros Ravelo Perez",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c12",
+      "statementId": "w-3",
+      "date": "2026-07-12",
+      "description": "Zelle payment from Milagros Ravelo Perez Conf# J712",
+      "amount": 172.5,
+      "counterparty": "Milagros Ravelo Perez",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c13",
+      "statementId": "p-3",
+      "date": "2026-07-22",
+      "description": "Zelle payment from Milagros Ravelo Perez Conf# J722",
+      "amount": 100,
+      "counterparty": "Milagros Ravelo Perez",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c14",
+      "statementId": "p-3",
+      "date": "2026-07-28",
+      "description": "Zelle payment from Milagros Ravelo Perez Conf# J728",
+      "amount": 1500,
+      "counterparty": "Milagros Ravelo Perez",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c15",
+      "statementId": "b-jun",
+      "date": "2026-06-12",
+      "description": "BEHAVIOR PROFESS DES:PAYROLL ID:0612 INDN:LAZAGA BEHAVIORAL SERV CO ID:XXXXX7421 PPD",
+      "amount": 2013,
+      "counterparty": "BEHAVIOR PROFESS",
+      "category": "payroll"
+    },
+    {
+      "id": "c16",
+      "statementId": "b-jun",
+      "date": "2026-06-26",
+      "description": "BEHAVIOR PROFESS DES:PAYROLL ID:0626 INDN:LAZAGA BEHAVIORAL SERV CO ID:XXXXX7421 PPD",
+      "amount": 1848,
+      "counterparty": "BEHAVIOR PROFESS",
+      "category": "payroll"
+    },
+    {
+      "id": "c17",
+      "statementId": "b-may",
+      "date": "2026-05-14",
+      "description": "BEHAVIOR PROFESS DES:PAYROLL ID:0514 INDN:LAZAGA BEHAVIORAL SERV CO ID:XXXXX7421 PPD",
+      "amount": 2211,
+      "counterparty": "BEHAVIOR PROFESS",
+      "category": "payroll"
+    },
+    {
+      "id": "c18",
+      "statementId": "b-may",
+      "date": "2026-05-28",
+      "description": "BEHAVIOR PROFESS DES:PAYROLL ID:0528 INDN:LAZAGA BEHAVIORAL SERV CO ID:XXXXX7421 PPD",
+      "amount": 2508,
+      "counterparty": "BEHAVIOR PROFESS",
+      "category": "payroll"
+    },
+    {
+      "id": "c19",
+      "statementId": "w-2",
+      "date": "2026-05-26",
+      "description": "Zelle payment from Milagros Ravelo Perez Conf# M526",
+      "amount": 1300,
+      "counterparty": "Milagros Ravelo Perez",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c20",
+      "statementId": "b-apr",
+      "date": "2026-04-16",
+      "description": "BEHAVIOR PROFESS DES:PAYROLL ID:0416 INDN:LAZAGA BEHAVIORAL SERV CO ID:XXXXX7421 PPD",
+      "amount": 2508,
+      "counterparty": "BEHAVIOR PROFESS",
+      "category": "payroll"
+    },
+    {
+      "id": "c21",
+      "statementId": "w-1",
+      "date": "2026-04-20",
+      "description": "Zelle payment from Milagros Ravelo Perez Conf# P420",
+      "amount": 3000,
+      "counterparty": "Milagros Ravelo Perez",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c22",
+      "statementId": "w-1",
+      "date": "2026-04-09",
+      "description": "Zelle payment from Milagros Ravelo Perez Conf# P409",
+      "amount": 40,
+      "counterparty": "Milagros Ravelo Perez",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c23",
+      "statementId": "w-1",
+      "date": "2026-04-11",
+      "description": "Zelle payment from Milagros Ravelo Perez Conf# P411",
+      "amount": 44,
+      "counterparty": "Milagros Ravelo Perez",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c24",
+      "statementId": "w-1",
+      "date": "2026-04-25",
+      "description": "Zelle payment from Milagros Ravelo Perez Conf# P425",
+      "amount": 214,
+      "counterparty": "Milagros Ravelo Perez",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c25",
+      "statementId": "w-1",
+      "date": "2026-04-30",
+      "description": "Zelle payment from Milagros Ravelo Perez Conf# P430",
+      "amount": 1500,
+      "counterparty": "Milagros Ravelo Perez",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c26",
+      "statementId": "p-2",
+      "date": "2026-07-03",
+      "description": "Zelle payment from CHABELY LAZAGA Conf# X703",
+      "amount": 800,
+      "counterparty": "CHABELY LAZAGA",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c27",
+      "statementId": "p-3",
+      "date": "2026-08-05",
+      "description": "Capital One Transfer Chabely Lazaga Ravelo",
+      "amount": 500,
+      "counterparty": "Chabely Lazaga Ravelo",
+      "category": "internal_transfer"
+    },
+    {
+      "id": "c28",
+      "statementId": "p-2",
+      "date": "2026-06-20",
+      "description": "Zelle payment from Carlos Gil Perez Conf# C620",
+      "amount": 300,
+      "counterparty": "Carlos Gil Perez",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c29",
+      "statementId": "p-3",
+      "date": "2026-07-25",
+      "description": "Zelle payment from Sheyla Lazaga Ravelo Conf# S725",
+      "amount": 200,
+      "counterparty": "Sheyla Lazaga Ravelo",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c30",
+      "statementId": "p-3",
+      "date": "2026-08-10",
+      "description": "Zelle payment from Ravelo Sheyla Conf# S810",
+      "amount": 150,
+      "counterparty": "Ravelo Sheyla",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c31",
+      "statementId": "w-4",
+      "date": "2026-09-02",
+      "description": "Zelle payment from Alondra Lopez Conf# A902",
+      "amount": 60,
+      "counterparty": "Alondra Lopez",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c32",
+      "statementId": "w-1",
+      "date": "2026-05-03",
+      "description": "Zelle payment from Vivian Llano Conf# V503",
+      "amount": 90,
+      "counterparty": "Vivian Llano",
+      "category": "zelle_p2p"
+    },
+    {
+      "id": "c33",
+      "statementId": "b-jul",
+      "date": "2026-07-31",
+      "description": "Bank of America DES:CASHREWARD ID:XXXX",
+      "amount": 509.85,
+      "counterparty": null,
+      "category": "cashback_reward"
+    },
+    {
+      "id": "c34",
+      "statementId": "b-may",
+      "date": "2026-05-12",
+      "description": "WT FED#0512 Banco Bilbao Viz /Ftr/ Bnf=Persona",
+      "amount": 4000,
+      "counterparty": "Banco Bilbao Viz",
+      "category": "wire"
+    },
+    {
+      "id": "c35",
+      "statementId": "w-0",
+      "date": "2026-01-20",
+      "description": "Zelle payment from Milagros Ravelo Perez Conf# E120",
+      "amount": 500,
+      "counterparty": "Milagros Ravelo Perez",
+      "category": "zelle_p2p"
+    }
+  ]
+}
