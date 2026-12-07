@@ -72,15 +72,12 @@ export const AuthProvider: React.FC<AuthProviderProps> = ({ children }) => {
 
         const {
           data: { subscription: authSubscription },
-        } = supabase.auth.onAuthStateChange(async (_event, session) => {
+        } = supabase.auth.onAuthStateChange((_event, session) => {
           if (!isMounted) return
-          if (session?.user) {
-            setUser(session.user)
-            await loadUserProfile(session.user.id)
-          } else {
-            setUser(null)
-          }
+          setUser(session?.user ?? null)
           setLoading(false)
+          // Supabase holds an auth lock while this runs: querying here deadlocks every later getSession().
+          if (session?.user) setTimeout(() => loadUserProfile(session.user.id), 0)
         })
 
         subscription = authSubscription
